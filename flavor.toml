@@ -142,7 +142,7 @@ rules = [
 ]
 
 [icon]
-prepend_dirs  = [
+dirs  = [
     { name = ".config", text = "", fg = "#ffa066" },
     { name = ".git", text = "", fg = "#7aa89f" },
     { name = ".github", text = "", fg = "#7aa89f" },
