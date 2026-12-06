@@ -86,7 +86,7 @@ title = {}
 value = {}
 selected = { reversed = true }
 
-[completion]
+[cmp]
 border = { fg = "#7fb4ca" }
 active = { reversed = true }
 inactive = {}
@@ -106,11 +106,10 @@ cand = { fg = "#7e9cd8" }
 desc = { fg = "#54546d" }
 
 [help]
-on = { fg = "#7aa89f" }
-run = { fg = "#957fb8" }
-desc = {}
+border = { fg = "#dcd7ba" }
+chord = { fg = "#7aa89f" }
+action = {}
 hovered = { reversed = true, bold = true }
-footer = { fg = "#1f1f28", bg = "#dcd7ba" }
 
 [notify]
 title_info = { fg = "#98bb6c" }
@@ -140,4 +139,39 @@ rules = [
     # fallback
     { url = "*", fg = "#dcd7ba" },
     { url = "*/", fg = "#7e9cd8" },
+]
+
+[icon]
+dirs  = [
+    { name = ".config", text = "", fg = "#ffa066" },
+    { name = ".git", text = "", fg = "#7aa89f" },
+    { name = ".github", text = "", fg = "#7aa89f" },
+    { name = ".npm", text = "", fg = "#7e9cd8" },
+    { name = "Desktop", text = "", fg = "#6a9589" },
+    { name = "Development", text = "", fg = "#6a9589" },
+    { name = "Documents", text = "", fg = "#6a9589" },
+    { name = "Downloads", text = "", fg = "#6a9589" },
+    { name = "Library", text = "", fg = "#6a9589" },
+    { name = "Movies", text = "", fg = "#6a9589" },
+    { name = "Music", text = "", fg = "#6a9589" },
+    { name = "Pictures", text = "", fg = "#6a9589" },
+    { name = "Public", text = "", fg = "#6a9589" },
+    { name = "Videos", text = "", fg = "#6a9589" },
+]
+conds = [
+    # Special files
+    { if = "orphan", text = "", fg = "#c34043" },
+    { if = "link", text = "", fg = "#727169" },
+    { if = "block", text = "", fg = "#e6c384" },
+    { if = "char", text = "", fg = "#e6c384" },
+    { if = "fifo", text = "", fg = "#e6c384" },
+    { if = "sock", text = "", fg = "#e6c384" },
+    { if = "sticky", text = "", fg = "#e6c384" },
+    { if = "dummy", text = "", fg = "#c34043" },
+
+    # Fallback
+    { if = "dir & hovered", text = "", fg = "#7e9cd8" },
+    { if = "dir", text = "", fg = "#7e9cd8" },
+    { if = "exec", text = "", fg = "#76946a" },
+    { if = "!dir", text = "", fg = "#dcd7ba" },
 ]
