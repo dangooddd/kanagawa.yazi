@@ -107,7 +107,7 @@ desc = { fg = "#54546d" }
 
 [help]
 border = { fg = "#dcd7ba" }
-chord = { fg = "#7e9cd8" }
+chord = { fg = "#7aa89f" }
 action = {}
 hovered = { reversed = true, bold = true }
 
